@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Illustrated map showing Foxglove Coffee Roasters at 412 Larkspur Lane in West Asheville">
+  <rect width="800" height="520" fill="#efe6d3"/>
+
+  <!-- city blocks -->
+  <g fill="#e6dcc4">
+    <rect x="40" y="40" width="180" height="120" rx="6"/>
+    <rect x="40" y="320" width="180" height="160" rx="6"/>
+    <rect x="600" y="40" width="160" height="150" rx="6"/>
+    <rect x="600" y="350" width="160" height="130" rx="6"/>
+  </g>
+
+  <!-- park -->
+  <rect x="270" y="40" width="240" height="115" rx="8" fill="#cdd6bb"/>
+  <g fill="#9aab82">
+    <circle cx="320" cy="95" r="20"/>
+    <circle cx="380" cy="80" r="16"/>
+    <circle cx="445" cy="100" r="22"/>
+  </g>
+  <text x="390" y="100" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#5d6a48">Larkspur Park</text>
+
+  <!-- river -->
+  <path d="M0 470 C 120 440, 220 510, 360 470 C 500 430, 620 500, 800 460 L 800 520 L 0 520 Z" fill="#bcd0d6"/>
+  <text x="120" y="505" font-family="Georgia, serif" font-size="14" fill="#5c7079" font-style="italic">French Broad River</text>
+
+  <!-- roads -->
+  <g>
+    <!-- Haywood Road (horizontal, main) -->
+    <rect x="0" y="200" width="800" height="44" fill="#f7f2e8"/>
+    <line x1="0" y1="222" x2="800" y2="222" stroke="#d8ccae" stroke-width="3" stroke-dasharray="22 16"/>
+    <!-- Larkspur Lane (horizontal, where Foxglove sits) -->
+    <rect x="0" y="290" width="800" height="34" fill="#f7f2e8"/>
+    <line x1="0" y1="307" x2="800" y2="307" stroke="#d8ccae" stroke-width="2.5" stroke-dasharray="16 12"/>
+    <!-- Vine Street (vertical) -->
+    <rect x="240" y="0" width="36" height="520" fill="#f7f2e8"/>
+    <line x1="258" y1="0" x2="258" y2="520" stroke="#d8ccae" stroke-width="2.5" stroke-dasharray="16 12"/>
+    <!-- Sumac Street (vertical) -->
+    <rect x="540" y="0" width="36" height="520" fill="#f7f2e8"/>
+    <line x1="558" y1="0" x2="558" y2="520" stroke="#d8ccae" stroke-width="2.5" stroke-dasharray="16 12"/>
+  </g>
+
+  <!-- road labels -->
+  <text x="650" y="194" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#8a7d5e">HAYWOOD ROAD</text>
+  <text x="40" y="283" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#8a7d5e">LARKSPUR LANE</text>
+  <text x="266" y="380" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#8a7d5e" transform="rotate(90 266 380)">VINE ST</text>
+  <text x="566" y="120" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#8a7d5e" transform="rotate(90 566 120)">SUMAC ST</text>
+
+  <!-- marker pin at Foxglove on Larkspur Lane -->
+  <g transform="translate(400 307)">
+    <ellipse cx="0" cy="2" rx="16" ry="5" fill="#2f1c35" opacity="0.25"/>
+    <path d="M0 -54 C -18 -54, -28 -40, -28 -28 C -28 -12, -10 -2, 0 6 C 10 -2, 28 -12, 28 -28 C 28 -40, 18 -54, 0 -54 Z" fill="#b5476f"/>
+    <circle cx="0" cy="-30" r="11" fill="#f7f2e8"/>
+    <path d="M-3 -36c-4 4-4 9 0 13 4-4 4-9 0-13z" fill="#b5476f"/>
+    <rect x="-1.2" y="-26" width="2.4" height="8" fill="#6f7d5c"/>
+  </g>
+  <g>
+    <rect x="338" y="318" width="124" height="46" rx="8" fill="#43294a"/>
+    <text x="400" y="338" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#ffffff">Foxglove Coffee</text>
+    <text x="400" y="355" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#e7b9cc">412 Larkspur Lane</text>
+  </g>
+
+  <!-- compass -->
+  <g transform="translate(740 70)">
+    <circle r="26" fill="#f7f2e8" stroke="#d8ccae" stroke-width="2"/>
+    <path d="M0 -18 L6 4 L0 -2 L-6 4 Z" fill="#b5476f"/>
+    <text x="0" y="-30" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#43294a">N</text>
+  </g>
+</svg>
